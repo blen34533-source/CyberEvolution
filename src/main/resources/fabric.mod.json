@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "cyber_evolution",
+  "version": "0.1.0",
+  "name": "Cyber Evolution",
+  "description": "Androids, cyborgs, alien civilizations and advanced technology.",
+  "authors": ["blen34533-source"],
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.cyberevolution.CyberEvolution"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
