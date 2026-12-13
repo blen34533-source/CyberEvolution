@@ -11,6 +11,7 @@ public class CyberEvolution implements ModInitializer {
 
     @Override
     public void onInitialize() {
+ModEntities.register();
         CommandRegistrationCallback.EVENT.register(
             (dispatcher, registryAccess, environment) -> {
 
